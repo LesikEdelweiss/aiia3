@@ -1,0 +1,259 @@
+[
+  {
+    "scenario": "baseline",
+    "seed": 42,
+    "steps": 1000,
+    "fish": 40,
+    "obstacles": [
+      [
+        350,
+        210,
+        48
+      ],
+      [
+        650,
+        220,
+        60
+      ],
+      [
+        500,
+        460,
+        65
+      ]
+    ],
+    "neighbor_radius": 75,
+    "weights": {
+      "cohesion": 0.8,
+      "alignment": 1.0,
+      "separation": 1.6,
+      "obstacle": 3.0
+    },
+    "mean_neighbors": 10.738,
+    "mean_largest_group": 23.84,
+    "mean_polarization": 0.526,
+    "safety_reflections": 0,
+    "min_clearance": 1.041,
+    "max_speed": 3.0
+  },
+  {
+    "scenario": "few_obstacles",
+    "seed": 42,
+    "steps": 1000,
+    "fish": 40,
+    "obstacles": [
+      [
+        500,
+        350,
+        45
+      ]
+    ],
+    "neighbor_radius": 75,
+    "weights": {
+      "cohesion": 0.8,
+      "alignment": 1.0,
+      "separation": 1.6,
+      "obstacle": 3.0
+    },
+    "mean_neighbors": 9.26,
+    "mean_largest_group": 20.98,
+    "mean_polarization": 0.503,
+    "safety_reflections": 0,
+    "min_clearance": 63.0076,
+    "max_speed": 3.0
+  },
+  {
+    "scenario": "dense_obstacles",
+    "seed": 42,
+    "steps": 1000,
+    "fish": 40,
+    "obstacles": [
+      [
+        240,
+        180,
+        55
+      ],
+      [
+        500,
+        180,
+        65
+      ],
+      [
+        760,
+        180,
+        55
+      ],
+      [
+        240,
+        480,
+        60
+      ],
+      [
+        500,
+        480,
+        75
+      ],
+      [
+        760,
+        480,
+        60
+      ]
+    ],
+    "neighbor_radius": 75,
+    "weights": {
+      "cohesion": 0.8,
+      "alignment": 1.0,
+      "separation": 1.6,
+      "obstacle": 3.0
+    },
+    "mean_neighbors": 8.488,
+    "mean_largest_group": 15.56,
+    "mean_polarization": 0.299,
+    "safety_reflections": 0,
+    "min_clearance": 2.8423,
+    "max_speed": 3.0
+  },
+  {
+    "scenario": "small_radius",
+    "seed": 42,
+    "steps": 1000,
+    "fish": 40,
+    "obstacles": [
+      [
+        350,
+        210,
+        48
+      ],
+      [
+        650,
+        220,
+        60
+      ],
+      [
+        500,
+        460,
+        65
+      ]
+    ],
+    "neighbor_radius": 35,
+    "weights": {
+      "cohesion": 0.8,
+      "alignment": 1.0,
+      "separation": 1.6,
+      "obstacle": 3.0
+    },
+    "mean_neighbors": 2.299,
+    "mean_largest_group": 10.96,
+    "mean_polarization": 0.405,
+    "safety_reflections": 1,
+    "min_clearance": 0.01,
+    "max_speed": 3.0
+  },
+  {
+    "scenario": "strong_cohesion",
+    "seed": 42,
+    "steps": 1000,
+    "fish": 40,
+    "obstacles": [
+      [
+        350,
+        210,
+        48
+      ],
+      [
+        650,
+        220,
+        60
+      ],
+      [
+        500,
+        460,
+        65
+      ]
+    ],
+    "neighbor_radius": 75,
+    "weights": {
+      "cohesion": 2.0,
+      "alignment": 0.6,
+      "separation": 1.0,
+      "obstacle": 3.0
+    },
+    "mean_neighbors": 6.541,
+    "mean_largest_group": 10.64,
+    "mean_polarization": 0.377,
+    "safety_reflections": 0,
+    "min_clearance": 3.2502,
+    "max_speed": 3.0
+  },
+  {
+    "scenario": "weak_avoidance",
+    "seed": 42,
+    "steps": 1000,
+    "fish": 40,
+    "obstacles": [
+      [
+        350,
+        210,
+        48
+      ],
+      [
+        650,
+        220,
+        60
+      ],
+      [
+        500,
+        460,
+        65
+      ]
+    ],
+    "neighbor_radius": 75,
+    "weights": {
+      "cohesion": 0.8,
+      "alignment": 1.0,
+      "separation": 1.6,
+      "obstacle": 0.3
+    },
+    "mean_neighbors": 10.607,
+    "mean_largest_group": 19.68,
+    "mean_polarization": 0.577,
+    "safety_reflections": 11,
+    "min_clearance": 0.01,
+    "max_speed": 3.0
+  },
+  {
+    "scenario": "strong_avoidance",
+    "seed": 42,
+    "steps": 1000,
+    "fish": 40,
+    "obstacles": [
+      [
+        350,
+        210,
+        48
+      ],
+      [
+        650,
+        220,
+        60
+      ],
+      [
+        500,
+        460,
+        65
+      ]
+    ],
+    "neighbor_radius": 75,
+    "weights": {
+      "cohesion": 0.8,
+      "alignment": 1.0,
+      "separation": 1.6,
+      "obstacle": 5.0
+    },
+    "mean_neighbors": 8.668,
+    "mean_largest_group": 18.9,
+    "mean_polarization": 0.346,
+    "safety_reflections": 0,
+    "min_clearance": 3.9852,
+    "max_speed": 3.0
+  }
+]
